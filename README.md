@@ -1,1 +1,1 @@
-# [P1](siliconindustries.github.io/P1)
+# [P1](P1)
